@@ -616,7 +616,8 @@ async def info_menu(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
            "📅 Kunlik: +20 │ 📚 Grammar: +15\n"
            "🗂️ Mavzu: +5 │ 🎨 Sifat: +3\n"
            "🗣️ Dialog: +5 │ 🎧 Listening: +8\n"
-           "🔤 Talaffuz: +3-5")
+           "🔤 Talaffuz: +3-5\n\n"
+           "👨‍💻 Bot Meleboyev Tohirbek tomonidan yaratilgan")
     kb = [[InlineKeyboardButton("🔙 Menu", callback_data="main_menu")]]
     if update.callback_query:
         await update.callback_query.edit_message_text(txt, parse_mode="Markdown", reply_markup=InlineKeyboardMarkup(kb))
